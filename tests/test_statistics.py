@@ -1,6 +1,11 @@
 import pandas as pd
 import pytest
-from bharatelectra.statistics import bootstrap_mean_interval, fit_association_ols, pearson_correlation
+
+from bharatelectra.statistics import (
+    bootstrap_mean_interval,
+    fit_association_ols,
+    pearson_correlation,
+)
 
 def test_pearson_perfect_positive():
     assert pearson_correlation([1, 2, 3, 4], [2, 4, 6, 8])["r"] == pytest.approx(1)

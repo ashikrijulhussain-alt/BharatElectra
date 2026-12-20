@@ -1,5 +1,6 @@
 """Synthetic demonstration only. The values are not real election observations."""
 import pandas as pd
+
 from bharatelectra.demographics import describe_religion_context
 from bharatelectra.metrics import derive_electoral_metrics
 from bharatelectra.pipeline import summarize_panel

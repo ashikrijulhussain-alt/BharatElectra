@@ -1,8 +1,10 @@
 """Auditable CSV pipeline and machine-readable summary."""
-from pathlib import Path
 import json
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
+
 from .metrics import derive_electoral_metrics
 from .validation import validate_panel
 
@@ -25,7 +27,7 @@ def summarize_panel(frame: pd.DataFrame) -> dict:
     years = pd.to_numeric(frame.get("election_year", pd.Series(dtype=float)),
                           errors="coerce").dropna()
     return {
-        "project": "BharatElectra", "rows": int(len(frame)),
+        "project": "BharatElectra", "rows": len(frame),
         "distinct_elections": int(frame["election_id"].nunique())
             if "election_id" in frame.columns else 0,
         "distinct_geographies": int(frame["geography_id"].nunique())

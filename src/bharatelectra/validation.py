@@ -3,6 +3,7 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass
 from datetime import date
 from urllib.parse import urlparse
+
 import numpy as np
 import pandas as pd
 

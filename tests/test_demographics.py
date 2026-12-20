@@ -1,4 +1,5 @@
 import pandas as pd
+
 from bharatelectra.demographics import describe_religion_context, validate_demographic_context
 
 def test_aggregate_religion_shares():

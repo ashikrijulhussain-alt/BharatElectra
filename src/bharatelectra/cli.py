@@ -2,6 +2,7 @@
 import argparse
 import json
 import sys
+
 from .pipeline import load_panel, summarize_panel, write_json_report
 from .validation import validate_panel
 
