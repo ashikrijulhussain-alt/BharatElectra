@@ -2,6 +2,7 @@ import pandas as pd
 
 from bharatelectra.validation import validate_panel, validate_source_register
 
+
 def panel():
     return pd.DataFrame({
         "election_id": ["E1"], "election_year": [2024], "election_type": ["Lok Sabha"],

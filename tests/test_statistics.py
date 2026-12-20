@@ -7,6 +7,7 @@ from bharatelectra.statistics import (
     pearson_correlation,
 )
 
+
 def test_pearson_perfect_positive():
     assert pearson_correlation([1, 2, 3, 4], [2, 4, 6, 8])["r"] == pytest.approx(1)
 

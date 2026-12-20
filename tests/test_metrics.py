@@ -3,6 +3,7 @@ import pandas as pd
 
 from bharatelectra.metrics import derive_electoral_metrics
 
+
 def test_metric_formulas_and_zero_denominators():
     frame = pd.DataFrame({"registered_electors": [1000, 0], "votes_polled": [600, 0],
         "valid_votes": [590, 0], "candidate_reported_spend_inr": [10000, 1000],

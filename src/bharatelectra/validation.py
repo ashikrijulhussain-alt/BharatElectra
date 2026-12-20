@@ -1,5 +1,6 @@
 """Schema and provenance checks for constituency-level election panels."""
 from __future__ import annotations
+
 from dataclasses import asdict, dataclass
 from datetime import date
 from urllib.parse import urlparse

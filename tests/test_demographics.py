@@ -2,6 +2,7 @@ import pandas as pd
 
 from bharatelectra.demographics import describe_religion_context, validate_demographic_context
 
+
 def test_aggregate_religion_shares():
     frame = pd.DataFrame({"geography_id": ["G1"], "census_year": [2011],
         "hindu_share": [0.50], "muslim_share": [0.30], "christian_share": [0.05],
